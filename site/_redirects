@@ -1,0 +1,31 @@
+# Official external links and canonical URL preservation
+/joindre /fr/rejoindre/ 301
+/joindre/ /fr/rejoindre/ 301
+/lost /activation/ 301
+/lost/ /activation/ 301
+/fr/lost /fr/activation/ 301
+/fr/lost/ /fr/activation/ 301
+/fr/accueil /fr/ 301
+/fr/accueil/ /fr/ 301
+/fr/soutenir-nbgsara /fr/soutenir/ 301
+/fr/soutenir-nbgsara/ /fr/soutenir/ 301
+/fr/news/2024/04/15/test-de-francais /fr/nouvelles/ 301
+/fr/news/2024/04/15/test-de-francais/ /fr/nouvelles/ 301
+
+# Legacy WordPress dated news and report URLs
+/news/2026/10/18/2025-year-in-review /news/2025-year-in-review/ 301
+/news/2026/10/18/2025-year-in-review/ /news/2025-year-in-review/ 301
+/news/2025/09/14/2024-annual-review /news/2024-annual-review/ 301
+/news/2025/09/14/2024-annual-review/ /news/2024-annual-review/ 301
+/news/2024/10/06/subject-located-in-wards-creek /news/subject-located-in-wards-creek/ 301
+/news/2024/10/06/subject-located-in-wards-creek/ /news/subject-located-in-wards-creek/ 301
+/news/2024/07/08/positive-outcome-in-doaktown-search-and-rescue-operation /news/positive-outcome-in-doaktown-search-and-rescue-operation/ 301
+/news/2024/07/08/positive-outcome-in-doaktown-search-and-rescue-operation/ /news/positive-outcome-in-doaktown-search-and-rescue-operation/ 301
+/news/2024/05/27/2023-annual-review /news/2023-annual-review/ 301
+/news/2024/05/27/2023-annual-review/ /news/2023-annual-review/ 301
+/news/2024/02/11/nbgsara-volunteers-assist-in-snowstorm-response-efforts-in-cape-breton /news/nbgsara-volunteers-assist-in-snowstorm-response-efforts-in-cape-breton/ 301
+/news/2024/02/11/nbgsara-volunteers-assist-in-snowstorm-response-efforts-in-cape-breton/ /news/nbgsara-volunteers-assist-in-snowstorm-response-efforts-in-cape-breton/ 301
+/news/2024/02/01/nb-gsar-50-50-online-draw /news/nb-gsar-50-50-online-draw/ 301
+/news/2024/02/01/nb-gsar-50-50-online-draw/ /news/nb-gsar-50-50-online-draw/ 301
+/fr/news/2024/05/27/2023-revue-de-lannee /fr/nouvelles/2023-revue-de-lannee/ 301
+/fr/news/2024/05/27/2023-revue-de-lannee/ /fr/nouvelles/2023-revue-de-lannee/ 301

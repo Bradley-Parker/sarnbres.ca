@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <path id="arc-nb" d="M 157.5,238.5 A 428,428 0 0,1 842.5,238.5" />
+    <path id="arc-sar" d="M 179.4,394.6 A 337,337 0 0,1 820.6,394.6" />
+    <path id="arc-res" d="M 164.3,532.4 A 337,337 0 0,0 835.7,532.4" />
+    <path id="arc-nbf" d="M 111.7,679.2 A 428,428 0 0,0 888.3,679.2" />
+  </defs>
+
+  <path fill="#000000" stroke="#E5B94C" stroke-width="11" stroke-linejoin="miter" d="M 152.7,178.9
+           A 474,474 0 0,1 847.3,178.9
+           L 783.9,244.4
+           A 382,382 0 0,0 216.1,244.4 Z" />
+
+  <path fill="#000000" stroke="#E5B94C" stroke-width="11" stroke-linejoin="miter" d="M 103.5,759.2
+           A 474,474 0 0,0 896.5,759.2
+           L 820.4,708.1
+           A 382,382 0 0,1 179.6,708.1 Z" />
+
+  <circle cx="500" cy="500" r="382" fill="#000000" stroke="#E5B94C" stroke-width="11" />
+  <circle cx="500" cy="500" r="292" fill="#FFFFFF" stroke="#E5B94C" stroke-width="11" />
+
+  <text font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" fill="#E5B94C" text-anchor="middle" dominant-baseline="central" font-size="63" letter-spacing="3">
+    <textPath href="#arc-nb" startOffset="50%">NEW BRUNSWICK</textPath>
+  </text>
+
+  <text font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" fill="#E5B94C" text-anchor="middle" dominant-baseline="central" font-size="61" letter-spacing="2.5">
+    <textPath href="#arc-sar" startOffset="50%">SEARCH AND RESCUE</textPath>
+  </text>
+
+  <text font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" fill="#E5B94C" text-anchor="middle" dominant-baseline="central" font-size="54" letter-spacing="1.5">
+    <textPath href="#arc-res" startOffset="50%">RECHERCHE ET SAUVETAGE</textPath>
+  </text>
+
+  <text font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" fill="#E5B94C" text-anchor="middle" dominant-baseline="central" font-size="57.5" letter-spacing="2">
+    <textPath href="#arc-nbf" startOffset="50%">NOUVEAU-BRUNSWICK</textPath>
+  </text>
+
+  <text x="500" y="253" font-family="'Times New Roman', Georgia, 'Liberation Serif', serif" font-weight="400" font-size="48" fill="#000000" text-anchor="middle" dominant-baseline="central">N</text>
+  <text x="747" y="500" font-family="'Times New Roman', Georgia, 'Liberation Serif', serif" font-weight="400" font-size="48" fill="#000000" text-anchor="middle" dominant-baseline="central">E</text>
+  <text x="500" y="747" font-family="'Times New Roman', Georgia, 'Liberation Serif', serif" font-weight="400" font-size="48" fill="#000000" text-anchor="middle" dominant-baseline="central">S</text>
+  <text x="253" y="500" font-family="'Times New Roman', Georgia, 'Liberation Serif', serif" font-weight="400" font-size="48" fill="#000000" text-anchor="middle" dominant-baseline="central">W</text>
+
+  <g id="compass-rose">
+    <circle cx="500" cy="500" r="182" fill="none" stroke="#000000" stroke-width="7.5" />
+    <circle cx="500" cy="500" r="136" fill="none" stroke="#000000" stroke-width="5.5" />
+
+    <g fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round">
+      <g transform="rotate(45 500 500)">
+        <polygon points="500,500 476,476 489,418 500,348 511,418 524,476" />
+      </g>
+      <g transform="rotate(135 500 500)">
+        <polygon points="500,500 476,476 489,418 500,348 511,418 524,476" />
+      </g>
+      <g transform="rotate(225 500 500)">
+        <polygon points="500,500 476,476 489,418 500,348 511,418 524,476" />
+      </g>
+      <g transform="rotate(315 500 500)">
+        <polygon points="500,500 476,476 489,418 500,348 511,418 524,476" />
+      </g>
+
+      <polygon points="500,500 470,470 487,385 500,282 513,385 530,470" />
+      <g transform="rotate(90 500 500)">
+        <polygon points="500,500 470,470 487,385 500,282 513,385 530,470" />
+      </g>
+      <g transform="rotate(180 500 500)">
+        <polygon points="500,500 470,470 487,385 500,282 513,385 530,470" />
+      </g>
+      <g transform="rotate(270 500 500)">
+        <polygon points="500,500 470,470 487,385 500,282 513,385 530,470" />
+      </g>
+    </g>
+
+    <g stroke-width="3.2" stroke-linejoin="round" stroke="#000000">
+      <g transform="rotate(45 500 500)">
+        <polygon points="500,500 476,476 489,418 500,348" fill="#FFFFFF" />
+        <polygon points="500,500 500,348 511,418 524,476" fill="#000000" />
+      </g>
+      <g transform="rotate(135 500 500)">
+        <polygon points="500,500 476,476 489,418 500,348" fill="#FFFFFF" />
+        <polygon points="500,500 500,348 511,418 524,476" fill="#000000" />
+      </g>
+      <g transform="rotate(225 500 500)">
+        <polygon points="500,500 476,476 489,418 500,348" fill="#FFFFFF" />
+        <polygon points="500,500 500,348 511,418 524,476" fill="#000000" />
+      </g>
+      <g transform="rotate(315 500 500)">
+        <polygon points="500,500 476,476 489,418 500,348" fill="#FFFFFF" />
+        <polygon points="500,500 500,348 511,418 524,476" fill="#000000" />
+      </g>
+    </g>
+
+    <g stroke-width="3.5" stroke-linejoin="round" stroke="#000000">
+      <polygon points="500,500 470,470 487,385 500,282" fill="#FFFFFF" />
+      <polygon points="500,500 500,282 513,385 530,470" fill="#000000" />
+
+      <g transform="rotate(90 500 500)">
+        <polygon points="500,500 470,470 487,385 500,282" fill="#FFFFFF" />
+        <polygon points="500,500 500,282 513,385 530,470" fill="#000000" />
+      </g>
+
+      <g transform="rotate(180 500 500)">
+        <polygon points="500,500 470,470 487,385 500,282" fill="#FFFFFF" />
+        <polygon points="500,500 500,282 513,385 530,470" fill="#000000" />
+      </g>
+
+      <g transform="rotate(270 500 500)">
+        <polygon points="500,500 470,470 487,385 500,282" fill="#FFFFFF" />
+        <polygon points="500,500 500,282 513,385 530,470" fill="#000000" />
+      </g>
+    </g>
+  </g>
+</svg>

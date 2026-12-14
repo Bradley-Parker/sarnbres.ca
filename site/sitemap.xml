@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sarnbres.ca/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/teams/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/teams/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/equipes/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/fr/equipes/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/teams/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/equipes/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/join/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/join/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/rejoindre/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/fr/rejoindre/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/join/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/rejoindre/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/activation/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/activation/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/activation/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/fr/activation/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/activation/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/activation/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/news/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/nouvelles/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/fr/nouvelles/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/news/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/nouvelles/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/news/2025-year-in-review/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/news/2025-year-in-review/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/nouvelles/2025-revue-de-lannee/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/fr/nouvelles/2025-revue-de-lannee/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/news/2025-year-in-review/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/nouvelles/2025-revue-de-lannee/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/support/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/soutenir/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/fr/soutenir/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/support/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/soutenir/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/contact/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/contact/" />
+  </url>
+  <url>
+    <loc>https://sarnbres.ca/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://sarnbres.ca/contact/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://sarnbres.ca/fr/contact/" />
+  </url>
+</urlset>

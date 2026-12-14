@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 265" role="img" aria-label="New Brunswick autumn ridge and search sector graphic">
+  <rect width="460" height="265" fill="#172F23" />
+  <ellipse cx="350" cy="65" rx="140" ry="70" fill="#DE7907" fill-opacity="0.16" />
+  <path d="M0 195 Q 110 140 215 178 T 405 152 L 460 168 L 460 265 L 0 265 Z" fill="#25523B" />
+  <path d="M0 215 Q 130 175 260 208 T 460 190 L 460 265 L 0 265 Z" fill="#193829" />
+  <path d="M0 235 Q 150 205 310 232 T 460 218 L 460 265 L 0 265 Z" fill="#0F231A" />
+  <path d="M44 210 L56 172 L68 210 Z M66 212 L80 162 L94 212 Z" fill="#DE7907" fill-opacity="0.72" />
+  <path d="M116 216 L128 178 L140 216 Z M136 218 L150 168 L164 218 Z" fill="#E5B94C" fill-opacity="0.65" />
+  <circle cx="322" cy="110" r="56" fill="none" stroke="#E5B94C" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 4" />
+  <circle cx="322" cy="110" r="26" fill="none" stroke="#E5B94C" stroke-opacity="0.65" stroke-width="1.5" />
+  <circle cx="322" cy="110" r="6" fill="#E5B94C" />
+  <path d="M96 172 L 214 138 L 322 110" stroke="#FAF6EE" stroke-opacity="0.68" stroke-width="2" stroke-dasharray="5 5" />
+  <circle cx="96" cy="172" r="4.5" fill="#FAF6EE" />
+  <circle cx="214" cy="138" r="4.5" fill="#FAF6EE" />
+  <text x="22" y="34" fill="#E5B94C" font-size="12" font-family="monospace">45.9636 N, 66.6431 W · NEW BRUNSWICK</text>
+  <text x="22" y="54" fill="#FAF6EE" font-size="13" font-weight="700" font-family="sans-serif">RSC 1 TO 12 PROVINCIAL COVERAGE</text>
+</svg>
