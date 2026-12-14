@@ -70,7 +70,8 @@ Because this site runs as a single Cloudflare Worker, the `send_email` binding a
        }
      ]
      ```
-4. **Add Environment Variables in Cloudflare Worker Settings -> Variables and Secrets:**
+4. **Add Environment Variables in Worker Runtime Settings -> Variables and Secrets:**
+   * Add these under **Settings -> Variables and Secrets** (not **Settings -> Build -> Build variables and secrets**, which only applies during CI builds). `wrangler.jsonc` sets `"keep_vars": true` so dashboard text variables survive every GitHub deploy.
    * Add these to **Production** (and also to **Preview** if you want to test form delivery on PR previews):
      * `CONTACT_FROM_EMAIL` = `noreply@mail.sarnbres.ca` *(must match your onboarded sending domain)*
      * `CONTACT_TO_EMAIL` = `info@sarnbres.ca` *(must be verified in Destination Addresses on the Free plan)*
@@ -80,7 +81,7 @@ Because this site runs as a single Cloudflare Worker, the `send_email` binding a
 Choose Option B if you want confirmation receipts emailed back to visitors on the free tier, or if you prefer not to onboard a Cloudflare Email Sending domain.
 
 1. Verify `mail.sarnbres.ca` inside [Resend](https://resend.com/) and generate an API key.
-2. In Cloudflare Worker **Settings -> Variables and Secrets** (add to **Production**, and **Preview** if testing form delivery on PR previews):
+2. In Worker Runtime **Settings -> Variables and Secrets** (add to **Production**, and **Preview** if testing form delivery on PR previews; not Build variables):
    * `RESEND_API_KEY` *(Secret)*
    * `CONTACT_FROM_EMAIL` = `noreply@mail.sarnbres.ca` *(Variable)*
    * `CONTACT_TO_EMAIL` = `info@sarnbres.ca` *(Variable)*
@@ -93,13 +94,16 @@ Choose Option B if you want confirmation receipts emailed back to visitors on th
 
 After deploying, test these checks against your `workers.dev` preview URL:
 
-1. **Health endpoint:** Open `/api/health` in your browser and confirm HTTP `200`:
+1. **Health endpoint:** Open `/api/health` in your browser and confirm HTTP `200` with `"mailerReady": true`:
    ```json
    {
      "ok": true,
      "service": "sarnbres-ca",
      "turnstileConfigured": true,
-     "mailer": "cloudflare-email"
+     "mailer": "cloudflare-email",
+     "mailerReady": true,
+     "contactFromConfigured": true,
+     "contactToConfigured": true
    }
    ```
 2. **Legacy redirects (`site/_redirects`):**

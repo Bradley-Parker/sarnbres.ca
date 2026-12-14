@@ -245,15 +245,23 @@ export default {
       if (request.method !== "GET" && request.method !== "HEAD") {
         return jsonResponse({ ok: false, code: "METHOD_NOT_ALLOWED" }, 405);
       }
-      const mailer = env.CONTACT_EMAIL
+      const hasEmailBinding = Boolean(env.CONTACT_EMAIL);
+      const hasResendKey = Boolean(env.RESEND_API_KEY);
+      const hasFromEmail = Boolean(env.CONTACT_FROM_EMAIL);
+      const hasToEmail = Boolean(env.CONTACT_TO_EMAIL);
+      const mailer = hasEmailBinding
         ? "cloudflare-email"
-        : (env.RESEND_API_KEY ? "resend" : "unconfigured");
+        : (hasResendKey ? "resend" : "unconfigured");
+      const mailerReady = Boolean((hasEmailBinding || hasResendKey) && hasFromEmail && hasToEmail);
 
       return jsonResponse({
         ok: true,
         service: "sarnbres-ca",
         turnstileConfigured: Boolean(env.TURNSTILE_SECRET_KEY),
-        mailer
+        mailer,
+        mailerReady,
+        contactFromConfigured: hasFromEmail,
+        contactToConfigured: hasToEmail
       }, 200);
     }
 
